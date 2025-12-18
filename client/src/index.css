@@ -1,0 +1,248 @@
+/* =====================================================
+   RESET & BASE
+===================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: #f1f5f9; /* soft bluish gray */
+  color: #1e293b;
+}
+
+/* =====================================================
+   NAVBAR (STRONG IDENTITY)
+===================================================== */
+.navbar {
+  height: 64px;
+  background: linear-gradient(90deg, #4f46e5, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 56px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links span {
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.85;
+  padding-bottom: 6px;
+}
+
+.nav-links span:hover {
+  opacity: 1;
+}
+
+.nav-links .active {
+  opacity: 1;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* =====================================================
+   PAGE LAYOUT
+===================================================== */
+.container {
+  width: 55%;
+  min-width: 560px;
+  margin: 40px auto;
+}
+
+/* =====================================================
+   CARD (WARM & ELEVATED)
+===================================================== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.card h2,
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+/* =====================================================
+   FORM ELEMENTS (UNCHANGED VISUALLY)
+===================================================== */
+input {
+  width: 100%;
+  height: 44px;                 /* 🔑 FIXED HEIGHT */
+  padding: 0 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #c7d2fe;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* =====================================================
+   BUTTONS (SAME HEIGHT AS INPUTS)
+===================================================== */
+button {
+  height: 44px;                 /* 🔑 SAME AS INPUT */
+  padding: 0 18px;
+  border-radius: 10px;
+  border: none;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* Secondary buttons (Edit / Add) */
+button.secondary {
+  background: #0f172a;
+}
+
+button.secondary:hover {
+  background: #020617;
+}
+
+/* Danger */
+button.danger {
+  background: #ffffff;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+  margin-top: 16px;
+}
+
+button.danger:hover {
+  background: #fee2e2;
+}
+
+/* =====================================================
+   LEAD DETAILS
+===================================================== */
+.card p {
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+/* =====================================================
+   ACTION ROW (PERFECTLY ALIGNED)
+===================================================== */
+.actions {
+  display: flex;
+  align-items: center;     /* 🔑 FIX */
+  gap: 12px;
+  margin-top: 18px;
+  flex-wrap: nowrap;
+}
+
+/* =====================================================
+   FEEDBACK SECTION
+===================================================== */
+.feedback-section {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.feedback-section h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #4f46e5;
+}
+
+.feedback-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feedback-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.feedback-text {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.feedback-time {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* =====================================================
+   FEEDBACK INPUT + BUTTONS (SCREENSHOT FIX)
+===================================================== */
+.feedback {
+  display: flex;
+  align-items: center;   /* 🔑 FIX */
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.feedback input {
+  flex: 1;
+  height: 44px;          /* 🔑 SAME HEIGHT */
+  margin-bottom: 0;     /* 🔑 FIX */
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 1200px) {
+  .container {
+    width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .container {
+    width: 92%;
+    min-width: unset;
+    margin: 24px auto;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}
